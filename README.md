@@ -1,9 +1,9 @@
 # Melih CETINKAYA
 
-[![Views](https://komarev.com/ghpvc/?username=melih0132&color=blue&style=flat-square&label=Profile+Views)](https://github.com/melih0132)
+[![Views](https://komarev.com/ghpvc/?username=melih0132\&color=blue\&style=flat-square\&label=Profile+Views)](https://github.com/melih0132)
 
-*Computer Science Student | Full-Stack Developer*  
-Annecy, France  
+*Computer Science Student | Full-Stack Developer*
+Annecy, France
 
 ## Professional Summary
 
@@ -12,38 +12,45 @@ Computer Science student specializing in full-stack development with practical e
 ## Technical Skills
 
 ### Programming Languages
-- **Frontend**: `HTML`, `CSS`, `JavaScript (ES6+)`, `XAML`  
-- **Backend**: `Python`, `C#/.NET`, `PHP`, `Bash`
-- **Mobile**: `Swift`, `Dart`  
-- **Databases**: `SQL`, `PL/pgSQL` (PostgreSQL)  
+
+* **Frontend**: `HTML`, `CSS`, `JavaScript (ES6+)`
+* **Backend**: `Python`, `C#/.NET`, `PHP`, `Bash`
+* **Mobile**: `Swift`, `Dart`
+* **Databases**: `SQL`, `PL/pgSQL` (PostgreSQL)
 
 ### Frameworks & Libraries
-- **Frontend**: `React`, `Vue.js`, `Next.js`, `Bootstrap`, `WordPress`  
-- **Backend**: `Node.js`/`Express`, `Laravel`, `FastAPI`, `Socket.io`  
-- **Mobile**: `Flutter`  
-- **Game Dev**: `Unity`, `Phaser 3`  
-- **APIs**: `REST`, `WebSockets`, `Axios`  
+
+* **Frontend**: `React`, `Vue.js`, `Next.js`, `Bootstrap`, `WordPress`
+* **Backend**: `Node.js`/`Express`, `Laravel`, `Symfony`, `FastAPI`, `Socket.io`
+* **Mobile**: `Flutter`
+* **Game Dev**: `Unity`, `Phaser 3`
+* **APIs**: `REST`, `WebSockets`, `Axios`
 
 ### Database Expertise
-- **Relational**: `PostgreSQL`, `pgAdmin`  
-- **NoSQL**: `MongoDB` 
-- **Modeling**: `ERD`, `JSON/JSONB` structures  
-- **Optimization**: query tuning, indexing  
+
+* **Relational**: `PostgreSQL`, `pgAdmin`
+* **NoSQL**: `MongoDB`
+* **Modeling**: `ERD`, `JSON/JSONB` structures
+* **Optimization**: query tuning, indexing
 
 ### Development Toolkit
-- **IDEs**: `VS Code`, `Visual Studio`, `Xcode`
-- **Version Control**: `Git` with `GitHub` / `GitLab` / `Bitbucket`  
-- **DevOps**: `Docker`, `Nginx`, `Azure`  
-- **Environments & Tools**: `Laragon`, `FileZilla`  
-- **Game Dev**: `Unity`
+
+* **IDEs**: `VS Code`, `Visual Studio`, `Xcode`
+* **Version Control**: `Git` with `GitHub` / `GitLab` / `Bitbucket`
+* **DevOps**: `Docker`, `Kubernetes (K8s)`, `Nginx`, `Azure`
+* **Environments & Tools**: `Laragon`, `FileZilla`
+* **Game Dev**: `Unity`
 
 ### Additional Competencies
-- **Data Analysis**: `Power BI`, advanced `Excel`  
-- **UI/UX**: `Figma`, `Framer`, basic `Illustrator`  
-- **Methodologies**: `Agile/Scrum`, `MVC`, `UML`  
+
+* **Data Analysis**: `Power BI`, advanced `Excel`
+* **UI/UX**: `Figma`, `Framer`, basic `Illustrator`
+* **Methodologies**: `Agile/Scrum`, `MVC`, `UML`
 
 ## Current Focus
-- Developing and customizing web solutions with `WordPress`  
+
+* Developing and customizing web solutions with `WordPress`
 
 ## Support
-[![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/melih0132)
+
+[![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge\&logo=paypal\&logoColor=white)](https://paypal.me/melih0132)
