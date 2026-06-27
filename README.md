@@ -13,22 +13,22 @@ Computer Science student specializing in full-stack development with practical e
 
 ### Programming Languages
 
-* **Frontend**: `HTML`, `CSS`, `JavaScript (ES6+)`
+* **Frontend**: `HTML`, `CSS`, `JavaScript (ES6+)`, `TypeScript`
 * **Backend**: `Python`, `C#/.NET`, `PHP`, `Bash`
 * **Mobile**: `Swift`, `Dart`
 * **Databases**: `SQL`, `PL/pgSQL` (PostgreSQL)
 
 ### Frameworks & Libraries
 
-* **Frontend**: `React`, `Vue.js`, `Next.js`, `Bootstrap`, `WordPress`
-* **Backend**: `Node.js`/`Express`, `Laravel`, `Symfony`, `FastAPI`, `Socket.io`
+* **Frontend**: `React`, `Vue.js`, `Next.js`, `Bootstrap`, `Tailwind CSS`, `WordPress`
+* **Backend**: `Node.js`, `Express`, `Laravel`, `Symfony`, `FastAPI`, `Socket.io`
 * **Mobile**: `Flutter`
 * **Game Dev**: `Unity`, `Phaser 3`
-* **APIs**: `REST`, `WebSockets`, `Axios`
+* **APIs**: `REST`, `GraphQL`, `WebSockets`, `Axios`
 
 ### Database Expertise
 
-* **Relational**: `PostgreSQL`, `pgAdmin`
+* **Relational**: `PostgreSQL`, `MySQL`, `SQLite`, `pgAdmin`
 * **NoSQL**: `MongoDB`
 * **Modeling**: `ERD`, `JSON/JSONB` structures
 * **Optimization**: query tuning, indexing
@@ -38,14 +38,14 @@ Computer Science student specializing in full-stack development with practical e
 * **IDEs**: `VS Code`, `Visual Studio`, `Xcode`
 * **Version Control**: `Git` with `GitHub` / `GitLab` / `Bitbucket`
 * **DevOps**: `Docker`, `Kubernetes (K8s)`, `Nginx`, `Azure`
-* **Environments & Tools**: `Laragon`, `FileZilla`
+* **Environments & Tools**: `Laragon`, `FileZilla`, `Postman`
 * **Game Dev**: `Unity`
 
 ### Additional Competencies
 
 * **Data Analysis**: `Power BI`, advanced `Excel`
 * **UI/UX**: `Figma`, `Framer`, basic `Illustrator`
-* **Methodologies**: `Agile/Scrum`, `MVC`, `UML`
+* **Methodologies**: `Agile/Scrum`, `MVC`, `UML`, `Git Flow`
 
 ## Current Focus
 
