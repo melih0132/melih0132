@@ -2,12 +2,12 @@
 
 [![Views](https://komarev.com/ghpvc/?username=melih0132\&color=blue\&style=flat-square\&label=Profile+Views)](https://github.com/melih0132)
 
-*Computer Science Student | Full-Stack Developer*
-Annecy, France
+*Applied Mathematics, Computer Science and Social Sciences | Full-Stack Developer*
+Grenoble, France
 
 ## Professional Summary
 
-Computer Science student specializing in full-stack development with practical experience in designing and deploying web applications, APIs, and database systems. Skilled in modern frameworks, cloud environments, and Agile workflows. Strong focus on building efficient, scalable solutions and continuously advancing technical expertise.
+Student specializing in applied mathematics, computer science, and social sciences, with practical experience in designing and deploying web applications, APIs, and database systems. Skilled in modern frameworks, cloud environments, and Agile workflows. Strong focus on building efficient, scalable solutions and continuously advancing technical expertise.
 
 ## Technical Skills
 
@@ -49,7 +49,7 @@ Computer Science student specializing in full-stack development with practical e
 
 ## Current Focus
 
-* Developing and customizing web solutions with `WordPress`
+* Currently pursuing a Master's degree in `Applied Mathematics, Computer Science and Social Sciences (MIASHS)`
 
 ## Support
 
